@@ -1,0 +1,37 @@
+{
+  "name": "sic-code-assistant",
+  "displayName": "SIC Code Assistant",
+  "description": "Phát hiện lỗi bảo mật, sinh unit test và gợi ý tối ưu mã nguồn (bản hello world tuần 1)",
+  "version": "0.0.1",
+  "publisher": "sic-team",
+  "engines": { "vscode": "^1.85.0" },
+  "categories": ["Linters", "Other"],
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      { "command": "sic.scan", "title": "SIC: Scan" }
+    ],
+    "configuration": {
+      "title": "SIC Code Assistant",
+      "properties": {
+        "sic.serviceUrl": {
+          "type": "string",
+          "default": "http://127.0.0.1:8000",
+          "description": "Địa chỉ AI Service"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "vscode:prepublish": "npm run compile",
+    "package": "vsce package"
+  },
+  "devDependencies": {
+    "@types/node": "^18.19.0",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.4.0"
+  }
+}

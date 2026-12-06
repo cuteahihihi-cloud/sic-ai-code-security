@@ -1,0 +1,11 @@
+pandas
+pyarrow
+scikit-learn
+transformers
+bandit
+semgrep
+fastapi
+uvicorn
+pytest
+httpx
+tabulate
